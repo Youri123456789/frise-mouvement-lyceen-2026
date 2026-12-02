@@ -11,3 +11,8 @@ Page interactive : frise des prises de parole et décisions du gouvernement (30 
 Les données publiées dans la page sont uniquement des pourcentages et effectifs agrégés (585 répondants ayant terminé le questionnaire). Les réponses individuelles ne sont pas publiées.
 
 Projet réalisé à l'Institut Agro Rennes-Angers (M2), novembre 2026.
+
+## Contenu du dépôt
+
+- `index.html` : page autonome (générée depuis R Markdown), sans dépendance externe à installer.
+- `README.md` : ce fichier.
